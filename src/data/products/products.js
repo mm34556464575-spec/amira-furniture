@@ -1,4 +1,4 @@
-export const categories = {
+export const products = {
   bedrooms: {
     title: "غرف نوم كبيرة",
     images: [
@@ -14,7 +14,7 @@ export const categories = {
       "/images/kids/kids-1.jpg",
       "/images/kids/kids-2.jpg",
     ],
-  },
+  }, 
 
   wardrobes: {
     title: "دواليب",
